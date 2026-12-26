@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning Coach · 学习教练"
+  short_description: "按目标选择练习范围，逐步反馈，区分带练和独立完成，支持续学。"
+  default_prompt: "Use $learning-coach to help me practise one small skill, then check what I can do independently."

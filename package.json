@@ -1,0 +1,55 @@
+{
+  "name": "learning-coach-dsh",
+  "version": "0.1.0",
+  "description": "A portable learning coach for DeepSeek Harness and Agent Skills: goal-based practice, adjustable feedback and resumable progress.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "lzzut",
+    "url": "https://github.com/lzzut"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzzut/learning-coach.git"
+  },
+  "homepage": "https://github.com/lzzut/learning-coach#readme",
+  "bugs": {
+    "url": "https://github.com/lzzut/learning-coach/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skill",
+    "learning-coach",
+    "education",
+    "interactive-learning",
+    "coaching",
+    "tutor"
+  ],
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "icon.png",
+    "skills",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
